@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.venv/
+.env/
+out/
+results/
+*.npz
+*.csv
+*.png
+*.jpg

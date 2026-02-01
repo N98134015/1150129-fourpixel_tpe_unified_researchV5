@@ -1,0 +1,737 @@
+[
+  {
+    "id": 1,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "CPA-style diffusion (global/local/diff NPCR/UACI)",
+        "outputs": [
+          "cpa_mean.csv",
+          "cpa.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Key sensitivity (NPCR/UACI under key perturbation)",
+        "outputs": [
+          "keysens_mean.csv",
+          "keysens.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Thumbnail leakage metrics (thumb_psnr/thumb_ssim)",
+        "outputs": [
+          "thumbnail_mean.csv",
+          "thumbnail.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Robustness tests (noise / crop / JPEG) + curves",
+        "outputs": [
+          "robustness_mean.csv",
+          "robustness.csv",
+          "fig_robust/*"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Runtime benchmark (encrypt/decrypt ms)",
+        "outputs": [
+          "runtime_mean.csv",
+          "runtime.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "CPA-style diffusion (global/local/diff NPCR/UACI)",
+        "outputs": [
+          "cpa_mean.csv",
+          "cpa.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Key sensitivity (NPCR/UACI under key perturbation)",
+        "outputs": [
+          "keysens_mean.csv",
+          "keysens.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Thumbnail leakage metrics (thumb_psnr/thumb_ssim)",
+        "outputs": [
+          "thumbnail_mean.csv",
+          "thumbnail.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Robustness tests (noise / crop / JPEG) + curves",
+        "outputs": [
+          "robustness_mean.csv",
+          "robustness.csv",
+          "fig_robust/*"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Runtime benchmark (encrypt/decrypt ms)",
+        "outputs": [
+          "runtime_mean.csv",
+          "runtime.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "CPA-style diffusion (global/local/diff NPCR/UACI)",
+        "outputs": [
+          "cpa_mean.csv",
+          "cpa.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Key sensitivity (NPCR/UACI under key perturbation)",
+        "outputs": [
+          "keysens_mean.csv",
+          "keysens.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Thumbnail leakage metrics (thumb_psnr/thumb_ssim)",
+        "outputs": [
+          "thumbnail_mean.csv",
+          "thumbnail.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Robustness tests (noise / crop / JPEG) + curves",
+        "outputs": [
+          "robustness_mean.csv",
+          "robustness.csv",
+          "fig_robust/*"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Runtime benchmark (encrypt/decrypt ms)",
+        "outputs": [
+          "runtime_mean.csv",
+          "runtime.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "CPA-style diffusion (global/local/diff NPCR/UACI)",
+        "outputs": [
+          "cpa_mean.csv",
+          "cpa.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Key sensitivity (NPCR/UACI under key perturbation)",
+        "outputs": [
+          "keysens_mean.csv",
+          "keysens.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Thumbnail leakage metrics (thumb_psnr/thumb_ssim)",
+        "outputs": [
+          "thumbnail_mean.csv",
+          "thumbnail.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Robustness tests (noise / crop / JPEG) + curves",
+        "outputs": [
+          "robustness_mean.csv",
+          "robustness.csv",
+          "fig_robust/*"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Runtime benchmark (encrypt/decrypt ms)",
+        "outputs": [
+          "runtime_mean.csv",
+          "runtime.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "CPA-style diffusion (global/local/diff NPCR/UACI)",
+        "outputs": [
+          "cpa_mean.csv",
+          "cpa.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Key sensitivity (NPCR/UACI under key perturbation)",
+        "outputs": [
+          "keysens_mean.csv",
+          "keysens.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Thumbnail leakage metrics (thumb_psnr/thumb_ssim)",
+        "outputs": [
+          "thumbnail_mean.csv",
+          "thumbnail.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Robustness tests (noise / crop / JPEG) + curves",
+        "outputs": [
+          "robustness_mean.csv",
+          "robustness.csv",
+          "fig_robust/*"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Runtime benchmark (encrypt/decrypt ms)",
+        "outputs": [
+          "runtime_mean.csv",
+          "runtime.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "CPA-style diffusion (global/local/diff NPCR/UACI)",
+        "outputs": [
+          "cpa_mean.csv",
+          "cpa.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Key sensitivity (NPCR/UACI under key perturbation)",
+        "outputs": [
+          "keysens_mean.csv",
+          "keysens.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Thumbnail leakage metrics (thumb_psnr/thumb_ssim)",
+        "outputs": [
+          "thumbnail_mean.csv",
+          "thumbnail.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Robustness tests (noise / crop / JPEG) + curves",
+        "outputs": [
+          "robustness_mean.csv",
+          "robustness.csv",
+          "fig_robust/*"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Runtime benchmark (encrypt/decrypt ms)",
+        "outputs": [
+          "runtime_mean.csv",
+          "runtime.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "CPA-style diffusion (global/local/diff NPCR/UACI)",
+        "outputs": [
+          "cpa_mean.csv",
+          "cpa.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Key sensitivity (NPCR/UACI under key perturbation)",
+        "outputs": [
+          "keysens_mean.csv",
+          "keysens.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Thumbnail leakage metrics (thumb_psnr/thumb_ssim)",
+        "outputs": [
+          "thumbnail_mean.csv",
+          "thumbnail.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Robustness tests (noise / crop / JPEG) + curves",
+        "outputs": [
+          "robustness_mean.csv",
+          "robustness.csv",
+          "fig_robust/*"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Runtime benchmark (encrypt/decrypt ms)",
+        "outputs": [
+          "runtime_mean.csv",
+          "runtime.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "Security statistics (entropy/correlation/histogram χ²)",
+        "outputs": [
+          "security_mean.csv",
+          "security.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "title": "（待填）請在此貼上 reviewer/editor 的原始評論摘要",
+    "evidence": [
+      {
+        "label": "CPA-style diffusion (global/local/diff NPCR/UACI)",
+        "outputs": [
+          "cpa_mean.csv",
+          "cpa.csv"
+        ],
+        "command": "python experiments/run_comprehensive_experiment.py --input-dir <IMG_DIR or IMG_FILE> --out-dir <OUT> --master-key-hex <HEX>"
+      }
+    ]
+  }
+]
